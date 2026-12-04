@@ -1,0 +1,19 @@
+{
+  "name": "my-local-wa-bot",
+  "version": "1.0.0",
+  "description": "Local WhatsApp bot with YT download, sticker, auto status view, voice reply",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.0",
+    "pino": "^9.0.0",
+    "qrcode-terminal": "^0.12.0",
+    "sharp": "^0.33.0",
+    "google-tts-api": "^2.0.2",
+    "axios": "^1.7.0",
+    "fluent-ffmpeg": "^2.1.2",
+    "fs-extra": "^11.2.0"
+  }
+}
