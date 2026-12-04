@@ -1,6 +1,6 @@
 module.exports = {
   botName: 'MyLocalBot',
-  ownerNumber: '947XXXXXXXX', // ඔබේ WhatsApp number එක country code එක්ක
+  ownerNumber: '94783264765', // ඔබේ WhatsApp number එක country code එක්ක
   prefix: '!',                // command prefix
   sessionDir: './session',    // Baileys auth session folder
 
